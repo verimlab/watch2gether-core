@@ -1,0 +1,7 @@
+backend/yt-dlp.exe
+backend/yt-dlp_macos
+backend/dist/
+frontend/dist/
+node_modules/
+*.png
+*.svg
